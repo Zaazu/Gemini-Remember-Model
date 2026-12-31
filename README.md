@@ -17,7 +17,9 @@ A lightweight userscript for **Tampermonkey** and **Violentmonkey** that remembe
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/) in your browser.
-2. [**Install `gemini-remember-model.user.js` directly from GitHub**](https://raw.githubusercontent.com/Zaazu/Gemini-Remember-Model/main/gemini-remember-model.user.js).
+2. Install **Gemini Remember Model** from either source:
+   - [**Install from Greasy Fork**](https://greasyfork.org/en/scripts/614045-gemini-remember-model) (recommended for automatic updates)
+   - [**Install directly from GitHub (`gemini-remember-model.user.js`)**](https://github.com/Zaazu/Gemini-Remember-Model/releases/latest/download/gemini-remember-model.user.js)
 3. Open [gemini.google.com](https://gemini.google.com/) and pick your preferred model (and thinking level). Your choice will be remembered and restored automatically across chats.
 
 ## Configuration

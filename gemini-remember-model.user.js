@@ -1,7 +1,9 @@
 // ==UserScript==
-// @name         Gemini - Remember Last Model & Thinking Level
-// @namespace    https://gemini.google.com/
+// @name         Gemini Remember Model
+// @namespace    https://zaazu.dev/
 // @author       Zaazu
+// @homepageURL  https://github.com/Zaazu/Gemini-Remember-Model
+// @supportURL   https://github.com/Zaazu/Gemini-Remember-Model/issues
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=gemini.google.com
 // @version      1.1.0
 // @description  Remembers the last selected model and thinking level on gemini.google.com and restores them across all chats.
@@ -50,7 +52,7 @@
   let guardDebounceTimer = null;
 
   const log = (...args) => {
-    if (CONFIG.debug) console.log('[Gemini Remember]', ...args);
+    if (CONFIG.debug) console.log('[Gemini Remember Model]', ...args);
   };
 
   const cleanText = (str) => (str || '').replace(/\s+/g, ' ').trim();
@@ -383,7 +385,7 @@
 
       await closeMenuIfOpen(button);
     } catch (err) {
-      console.error('[Gemini Remember] Restore error:', err);
+      console.error('[Gemini Remember Model] Restore error:', err);
     } finally {
       document.documentElement.classList.remove(HIDE_CLASS);
       isRestoring = false;

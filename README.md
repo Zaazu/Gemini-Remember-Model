@@ -7,6 +7,7 @@ A lightweight userscript for **Tampermonkey** and **Violentmonkey** that remembe
 ## Features
 
 - **Remembers model & thinking level:** Saves both the model you select and its thinking level (when available for that model) using userscript storage.
+- **Resilient to model updates:** Nothing is hardcoded to specific model names or IDs—new models and thinking levels work automatically as soon as Google adds them. It matches by Gemini's internal mode ID first and falls back to menu labels if IDs change, and safely leaves the picker alone if a saved model is ever removed.
 - **Works across all chats:** Automatically restores your preference on new chats, existing chats, and Gems (`/`, `/app`, `/gem`, including multi-account `/u/<n>` URLs).
 - **Invisible switching:** Hides the model picker overlay while restoring your selection so menus don't flash on screen.
 - **Handles late chat loads:** Briefly watches the model switcher after navigating so late-hydrating chats don't override your preference, and immediately steps aside if you click the picker yourself.

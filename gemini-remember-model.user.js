@@ -14,6 +14,7 @@
 // @grant        GM_registerMenuCommand
 // @grant        unsafeWindow
 // @run-at       document-idle
+// @license      MIT
 // ==/UserScript==
 
 (function () {
